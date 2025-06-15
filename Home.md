@@ -1,3 +1,3 @@
 Welcome to the wiki!
 
-Here is be Tactigun Engine 2 documentation (SOON)
+Here will be Tactigun Engine 1 & 2 documentation!
